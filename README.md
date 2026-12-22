@@ -1,6 +1,6 @@
 
 
-```markdown
+
 # Agentic Irrigation System (Smart Agriculture)
 
 **SE-314 Software Construction — Semester Project**  
