@@ -1,0 +1,4 @@
+# higher priority wins
+rule heat_alert priority 30: when temperature > 40 and moisture < 20 then alert "heat stress";
+rule dry        priority 20: when moisture < 30 then irrigate 25;
+rule wet        priority 10: when moisture >= 60 then stop;
